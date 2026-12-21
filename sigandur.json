@@ -1,0 +1,57 @@
+{
+  "temple_name_kn": "ಶ್ರೀ ಸಿಗಂದೂರು ಚೌಡೇಶ್ವರಿ ದೇವಸ್ಥಾನ",
+  "temple_name_en": "Sri Sigandur Chowdeshwari Temple",
+  "location_kn": "ಸಿಗಂದೂರು, ತುಮರಿ, ಸಾಗರ ತಾಲೂಕು, ಶಿವಮೊಗ್ಗ",
+  "location_en": "Sigandur, Tumari, Sagara Taluk, Shivamogga",
+  "timings": [
+    {
+      "label_kn": "ಬೆಳಗಿನ ಪೂಜೆ ಮತ್ತು ದರ್ಶನ",
+      "label_en": "Morning Pooja & Darshana",
+      "time": "5:00 AM - 2:30 PM",
+      "note_kn": "ಸೇವೆಗಳು ಲಭ್ಯವಿವೆ",
+      "note_en": "Sevas available"
+    },
+    {
+      "label_kn": "ಮಧ್ಯಾಹ್ನ ವಿರಾಮ",
+      "label_en": "Afternoon Break",
+      "time": "2:30 PM - 4:00 PM",
+      "note_kn": "ದೇವಸ್ಥಾನ ಮುಚ್ಚಿರುತ್ತದೆ",
+      "note_en": "Temple closed"
+    },
+    {
+      "label_kn": "ಸಂಜೆಯ ದರ್ಶನ",
+      "label_en": "Evening Darshana",
+      "time": "4:00 PM - 9:00 PM",
+      "note_kn": "ದರ್ಶನ ಮಾತ್ರ (ಸೇವೆಗಳು ಇಲ್ಲ)",
+      "note_en": "Darshana only (no sevas)"
+    }
+  ],
+  "special_events": [
+    {
+      "date_kn": "ಜನವರಿ 14 - 15, 2027",
+      "date_en": "Jan 14 - 15, 2027",
+      "title_kn": "ಮಕರ ಸಂಕ್ರಾಂತಿ ಜಾತ್ರೆ",
+      "title_en": "Makara Sankranti Jatre",
+      "desc_kn": "ವಾರ್ಷಿಕ ವಿಶೇಷ ಪೂಜೆ ಮತ್ತು ಜಾತ್ರಾ ಮಹೋತ್ಸವ",
+      "desc_en": "Annual special pooja and Jatre festival"
+    },
+    {
+      "date_kn": "ಆಷಾಢ ಮಾಸ (ಜುಲೈ)",
+      "date_en": "Ashada Month (July)",
+      "title_kn": "ಆಷಾಢ ವಿಶೇಷ ಪೂಜೆ",
+      "title_en": "Ashada Special Pooja",
+      "desc_kn": "ಭಕ್ತರ ದಟ್ಟಣೆ ಹೆಚ್ಚು; ಮುಂಚಿತವಾಗಿ ಬರಲು ಸೂಚನೆ",
+      "desc_en": "Heavy devotee crowd; plan to arrive early"
+    },
+    {
+      "date_kn": "ಸೆಪ್ಟೆಂಬರ್ 30 - ಅಕ್ಟೋಬರ್ 10",
+      "date_en": "Sep 30 - Oct 10",
+      "title_kn": "ಶರನ್ನವರಾತ್ರಿ ಮಹೋತ್ಸವ",
+      "title_en": "Sharad Navaratri",
+      "desc_kn": "ಒಂಬತ್ತು ದಿನಗಳ ವಿಶೇಷ ಅಲಂಕಾರ ಮತ್ತು ಪೂಜೆ",
+      "desc_en": "Nine days of special alankara and pooja"
+    }
+  ],
+  "notice_kn": "ಹಬ್ಬಗಳು ಮತ್ತು ವಿಶೇಷ ದಿನಗಳಲ್ಲಿ ದರ್ಶನದ ಸಮಯ ಬದಲಾಗಬಹುದು. ಪ್ರಯಾಣಕ್ಕೂ ಮುನ್ನ ದೇವಸ್ಥಾನದ ಪ್ರಕಟಣೆ ಗಮನಿಸಿ.",
+  "notice_en": "Darshan timings may vary on festival days. Please verify temple announcements before travelling."
+}
