@@ -1,0 +1,181 @@
+{
+  "suvichara": [
+    { "kn": "ಶ್ರದ್ಧೆ ಮತ್ತು ತಾಳ್ಮೆಯಿಂದ ಮಾಡಿದ ಪ್ರತಿಯೊಂದು ಕೆಲಸವೂ ಯಶಸ್ಸಿನತ್ತ ಕೊಂಡೊಯ್ಯುತ್ತದೆ.", "en": "Every work done with devotion and patience leads toward success." },
+    { "kn": "ಒಳ್ಳೆಯ ಮಾತು ಮತ್ತು ನಗು ದಿನದ ಶುಭಾರಂಭಕ್ಕೆ ಶಕ್ತಿ ನೀಡುತ್ತದೆ.", "en": "Kind words and a smile give strength to a bright start of the day." },
+    { "kn": "ದೇವಿಯ ಅನುಗ್ರಹ ಮತ್ತು ನಮ್ಮ ಪರಿಶ್ರಮ ಜೊತೆಯಾದರೆ ಯಾವ ಕಷ್ಟವೂ ದೊಡ್ಡದಲ್ಲ.", "en": "With divine grace and sincere effort together, no obstacle is too big." },
+    { "kn": "ಇಂದಿನ ಸಣ್ಣ ಪ್ರಯತ್ನವೇ ನಾಳಿನ ದೊಡ್ಡ ಸಾಧನೆಗೆ ಮೆಟ್ಟಿಲು.", "en": "Today's small effort is the stepping stone to tomorrow's big achievement." },
+    { "kn": "ಮನಸ್ಸು ಶಾಂತವಾಗಿದ್ದರೆ ಪ್ರತಿ ನಿರ್ಧಾರವೂ ಸರಿಯಾದ ದಾರಿಯಲ್ಲೇ ಸಾಗುತ್ತದೆ.", "en": "When the mind is calm, every decision moves in the right direction." },
+    { "kn": "ಕೃತಜ್ಞತೆಯಿಂದ ದಿನ ಆರಂಭಿಸಿದರೆ ಮನೆಯಲ್ಲಿ ಸದಾ ನೆಮ್ಮದಿ ನೆಲೆಸುತ್ತದೆ.", "en": "Starting the day with gratitude brings lasting peace to the home." },
+    { "kn": "ಕಾಲಕ್ಕೆ ತಕ್ಕಂತೆ ಬದಲಾಗುವವರು ಮತ್ತು ಧೈರ್ಯ ಉಳ್ಳವರು ಸದಾ ಗೆಲ್ಲುತ್ತಾರೆ.", "en": "Those who adapt with time and hold courage always succeed." }
+  ],
+  "rashis": [
+    {
+      "id": "mesha", "name_kn": "ಮೇಷ", "name_en": "Aries", "symbol": "♈",
+      "lucky_color_kn": "ಕೆಂಪು", "lucky_color_en": "Red", "lucky_num": "9",
+      "daily_kn": [
+        "ಕೆಲಸದ ಸ್ಥಳದಲ್ಲಿ ಹೊಸ ಅವಕಾಶಗಳು ದೊರೆಯಲಿವೆ. ಕುಟುಂಬದವರ ಸಹಕಾರದಿಂದ ಮನಸ್ಸಿಗೆ ನೆಮ್ಮದಿ ಸಿಗಲಿದೆ. ಆರ್ಥಿಕ ವ್ಯವಹಾರದಲ್ಲಿ ಎಚ್ಚರಿಕೆ ವಹಿಸಿ.",
+        "ಇಂದು ನಿಮ್ಮ ಆತ್ಮವಿಶ್ವಾಸ ಹೆಚ್ಚಾಗಲಿದೆ. ಬಾಕಿ ಇದ್ದ ಕೆಲಸಗಳು ಸುಗಮವಾಗಿ ಪೂರ್ಣಗೊಳ್ಳುತ್ತವೆ. ಆರೋಗ್ಯದ ಬಗ್ಗೆ ಸಣ್ಣ ಕಾಳಜಿ ಅಗತ್ಯ.",
+        "ವ್ಯಾಪಾರ ಮತ್ತು ಕೃಷಿ ಕಾರ್ಯಗಳಲ್ಲಿ ಪ್ರಗತಿ ಕಂಡುಬರಲಿದೆ. ಹಿರಿಯರ ಆಶೀರ್ವಾದದಿಂದ ಶುಭ ಸುದ್ದಿ ಸಿಗುವ ಸಾಧ್ಯತೆ ಇದೆ."
+      ],
+      "daily_en": [
+        "New opportunities open up at work. Family support brings peace of mind. Stay mindful in financial transactions.",
+        "Confidence stays high today and pending tasks finish smoothly. Take gentle care of your health.",
+        "Steady progress in business and farming work. Good news is likely with elders' blessings."
+      ]
+    },
+    {
+      "id": "vrishabha", "name_kn": "ವೃಷಭ", "name_en": "Taurus", "symbol": "♉",
+      "lucky_color_kn": "ಬಿಳಿ", "lucky_color_en": "White", "lucky_num": "6",
+      "daily_kn": [
+        "ಧನಲಾಭದ ಸೂಚನೆ ಇದೆ. ಮನೆಯಲ್ಲಿ ಸಂತೋಷದ ವಾತಾವರಣ ಇರಲಿದೆ. ಅನಗತ್ಯ ಖರ್ಚುಗಳನ್ನು ನಿಯಂತ್ರಿಸುವುದು ಉತ್ತಮ.",
+        "ಕುಟುಂಬದೊಂದಿಗೆ ಉತ್ತಮ ಸಮಯ ಕಳೆಯುವಿರಿ. ಹೊಸ ಯೋಜನೆಗಳಿಗೆ ಹಿರಿಯರ ಸಲಹೆ ಪಡೆಯಿರಿ. ಆರೋಗ್ಯ ಉತ್ತಮವಾಗಿರುತ್ತದೆ.",
+        "ವೃತ್ತಿಜೀವನದಲ್ಲಿ ಗೌರವ ಹೆಚ್ಚಾಗಲಿದೆ. ಸ್ನೇಹಿತರ ಭೇಟಿಯಿಂದ ಮನಸ್ಸಿಗೆ ಉಲ್ಲಾಸ ಸಿಗಲಿದೆ."
+      ],
+      "daily_en": [
+        "Positive signs of financial gain and a joyful atmosphere at home. Keep unnecessary expenses in check.",
+        "Quality time with family ahead. Consult elders before starting new plans. Health remains steady.",
+        "Respect grows in your profession. Meeting friends lifts your spirits."
+      ]
+    },
+    {
+      "id": "mithuna", "name_kn": "ಮಿಥುನ", "name_en": "Gemini", "symbol": "♊",
+      "lucky_color_kn": "ಹಸಿರು", "lucky_color_en": "Green", "lucky_num": "5",
+      "daily_kn": [
+        "ಮಾತಿನಲ್ಲಿ ಮೃದುತ್ವ ಇರಲಿ; ಇದರಿಂದ ಪ್ರಮುಖ ಕೆಲಸಗಳು ಸುಲಭವಾಗಿ ನೆರವೇರುತ್ತವೆ. ಪ್ರಯಾಣದಿಂದ ಲಾಭವಿದೆ.",
+        "ಹೊಸ ಪರಿಚಯಗಳು ಭವಿಷ್ಯದಲ್ಲಿ ಉಪಯೋಗಕ್ಕೆ ಬರಲಿವೆ. ವ್ಯಾಪಾರದಲ್ಲಿ ಲಾಭದಾಯಕ ದಿನ.",
+        "ಬುದ್ಧಿವಂತಿಕೆಯ ನಿರ್ಧಾರಗಳಿಂದ ಕಷ್ಟದ ಕೆಲಸವೂ ಸುಲಭವಾಗಲಿದೆ. ಸಂಜೆ ವೇಳೆ ಶುಭ ವಾರ್ತೆ."
+      ],
+      "daily_en": [
+        "Gentle communication helps important tasks finish effortlessly. Short travel brings benefits.",
+        "New contacts will be helpful in the future. A rewarding day for trade and business.",
+        "Smart decisions make difficult work easy. Pleasant news expected by evening."
+      ]
+    },
+    {
+      "id": "karkataka", "name_kn": "ಕರ್ಕಾಟಕ", "name_en": "Cancer", "symbol": "♋",
+      "lucky_color_kn": "ಕೆನೆ ಬಿಳಿ", "lucky_color_en": "Cream", "lucky_num": "2",
+      "daily_kn": [
+        "ಮನಸ್ಸಿಗೆ ಶಾಂತಿ ಮತ್ತು ದೇವರ ಭಕ್ತಿಯಲ್ಲಿ ಆಸಕ್ತಿ ಹೆಚ್ಚಾಗಲಿದೆ. ಮನೆಯ ಹಿರಿಯರ ಆರೋಗ್ಯ ಸುಧಾರಿಸಲಿದೆ.",
+        "ಆರ್ಥಿಕ ಸ್ಥಿತಿ ಸ್ಥಿರವಾಗಿರುತ್ತದೆ. ಭಾವನಾತ್ಮಕ ನಿರ್ಧಾರಗಳನ್ನು ತಪ್ಪಿಸಿ ತಾಳ್ಮೆಯಿಂದ ಮುಂದುವರಿಯಿರಿ.",
+        "ಕುಟುಂಬದಲ್ಲಿ ಶುಭ ಕಾರ್ಯಗಳ ಬಗ್ಗೆ ಚರ್ಚೆ ನಡೆಯಲಿದೆ. ದೈವಾನುಗ್ರಹದಿಂದ ಕಾರ್ಯಸಿದ್ಧಿ."
+      ],
+      "daily_en": [
+        "Peace of mind and devotional focus increase. Elders' health shows positive improvement.",
+        "Finances remain stable. Avoid impulsive emotional decisions and move with patience.",
+        "Discussions around auspicious family events. Tasks succeed with divine blessings."
+      ]
+    },
+    {
+      "id": "simha", "name_kn": "ಸಿಂಹ", "name_en": "Leo", "symbol": "♌",
+      "lucky_color_kn": "ಕೇಸರಿ", "lucky_color_en": "Saffron", "lucky_num": "1",
+      "daily_kn": [
+        "ನಾಯಕತ್ವ ಗುಣಕ್ಕೆ ಮೆಚ್ಚುಗೆ ಸಿಗಲಿದೆ. ಸಮಾಜದಲ್ಲಿ ಗೌರವ ಮತ್ತು ಪ್ರತಿಷ್ಠೆ ಹೆಚ್ಚಾಗಲಿದೆ.",
+        "ಕಠಿಣ ಪರಿಶ್ರಮಕ್ಕೆ ತಕ್ಕ ಪ್ರತಿಫಲ ದೊರೆಯುತ್ತದೆ. ಹೂಡಿಕೆ ವಿಚಾರದಲ್ಲಿ ಯೋಚಿಸಿ ಹೆಜ್ಜೆ ಇಡಿ.",
+        "ಉತ್ಸಾಹಭರಿತ ದಿನ. ಕುಟುಂಬದ ಜವಾಬ್ದಾರಿಗಳನ್ನು ಯಶಸ್ವಿಯಾಗಿ ನಿಭಾಯಿಸುವಿರಿ."
+      ],
+      "daily_en": [
+        "Your leadership earns appreciation and respect grows in society.",
+        "Hard work brings well-deserved rewards. Think carefully before making investments.",
+        "An energetic day where you handle family responsibilities smoothly."
+      ]
+    },
+    {
+      "id": "kanya", "name_kn": "ಕನ್ಯಾ", "name_en": "Virgo", "symbol": "♍",
+      "lucky_color_kn": "ತಿಳಿ ಹಸಿರು", "lucky_color_en": "Light Green", "lucky_num": "5",
+      "daily_kn": [
+        "ಯೋಜಿತ ರೀತಿಯಲ್ಲಿ ಕೆಲಸ ಮಾಡುವುದರಿಂದ ಉತ್ತಮ ಫಲಿತಾಂಶ. ಆರೋಗ್ಯ ಮತ್ತು ಆಹಾರದ ಕಡೆ ಗಮನ ಕೊಡಿ.",
+        "ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಮತ್ತು ಉದ್ಯೋಗಿಗಳಿಗೆ ಅನುಕೂಲಕರ ದಿನ. ಬಾಕಿ ಹಣ ಕೈಸೇರುವ ಸಾಧ್ಯತೆ ಇದೆ.",
+        "ಸಣ್ಣಪುಟ್ಟ ಅಡೆತಡೆಗಳು ದೂರವಾಗಿ ಮನಸ್ಸಿಗೆ ಸಮಾಧಾನ ಸಿಗಲಿದೆ."
+      ],
+      "daily_en": [
+        "Planned execution delivers great results. Pay attention to diet and rest.",
+        "Favorable day for students and professionals. Pending dues may arrive.",
+        "Minor hurdles clear away, bringing calm and satisfaction."
+      ]
+    },
+    {
+      "id": "tula", "name_kn": "ತುಲಾ", "name_en": "Libra", "symbol": "♎",
+      "lucky_color_kn": "ಗುಲಾಬಿ", "lucky_color_en": "Pink", "lucky_num": "6",
+      "daily_kn": [
+        "ಸಂಬಂಧಗಳಲ್ಲಿ ಮಧುರತೆ ಹೆಚ್ಚಾಗಲಿದೆ. ಪಾಲುದಾರಿಕೆ ವ್ಯವಹಾರಗಳಲ್ಲಿ ಲಾಭದ ಸೂಚನೆ ಇದೆ.",
+        "ಸಮತೋಲನದ ನಿರ್ಧಾರಗಳಿಂದ ಎಲ್ಲರ ಮೆಚ್ಚುಗೆ ಪಡೆಯುವಿರಿ. ಕಲಾತ್ಮಕ ಕೆಲಸಗಳಲ್ಲಿ ಆಸಕ್ತಿ.",
+        "ಹೊಸ ವಸ್ತು ಖರೀದಿಯ ಯೋಗವಿದೆ. ಕುಟುಂಬದಲ್ಲಿ ಸಂತೋಷದ ಕ್ಷಣಗಳು."
+      ],
+      "daily_en": [
+        "Harmony grows in relationships. Partnership ventures show positive signs.",
+        "Balanced decisions win everyone's appreciation. Interest in creative pursuits rises.",
+        "Good day for household purchases and happy moments with loved ones."
+      ]
+    },
+    {
+      "id": "vrishchika", "name_kn": "ವೃಶ್ಚಿಕ", "name_en": "Scorpio", "symbol": "♏",
+      "lucky_color_kn": "ಕಡು ಕೆಂಪು", "lucky_color_en": "Maroon", "lucky_num": "9",
+      "daily_kn": [
+        "ಧೈರ್ಯ ಮತ್ತು ದೃಢಸಂಕಲ್ಪದಿಂದ ಕಷ್ಟದ ಕಾರ್ಯಗಳನ್ನು ಪೂರ್ಣಗೊಳಿಸುವಿರಿ. ಕೋಪವನ್ನು ನಿಯಂತ್ರಿಸಿ.",
+        "ಅನಿರೀಕ್ಷಿತ ಧನಲಾಭ ಅಥವಾ ಶುಭ ಸುದ್ದಿ ಬರಬಹುದು. ದೈವ ದರ್ಶನದಿಂದ ಶಾಂತಿ.",
+        "ವೃತ್ತಿಯಲ್ಲಿ ಹೊಸ ಜವಾಬ್ದಾರಿಗಳು ಬರಲಿವೆ; ಅವನ್ನು ಯಶಸ್ವಿಯಾಗಿ ನಿಭಾಯಿಸುವಿರಿ."
+      ],
+      "daily_en": [
+        "Courage and determination help complete tough tasks. Keep anger under control.",
+        "Unexpected gains or uplifting news possible. Temple visit or prayer brings peace.",
+        "New responsibilities arrive at work and you will handle them well."
+      ]
+    },
+    {
+      "id": "dhanu", "name_kn": "ಧನು", "name_en": "Sagittarius", "symbol": "♐",
+      "lucky_color_kn": "ಹಳದಿ", "lucky_color_en": "Yellow", "lucky_num": "3",
+      "daily_kn": [
+        "ಧಾರ್ಮಿಕ ಕಾರ್ಯಗಳಲ್ಲಿ ಭಾಗವಹಿಸುವ ಯೋಗವಿದೆ. ಗುರುಹಿರಿಯರ ಮಾರ್ಗದರ್ಶನ ಲಾಭದಾಯಕ.",
+        "ದೂರದ ಪ್ರಯಾಣ ಅಥವಾ ಶುಭ ಕಾರ್ಯಗಳಿಗೆ ಅನುಕೂಲಕರ ದಿನ. ಅದೃಷ್ಟ ನಿಮ್ಮ ಜೊತೆಗಿದೆ.",
+        "ಶಿಕ್ಷಣ ಮತ್ತು ವ್ಯಾಪಾರ ಕ್ಷೇತ್ರದಲ್ಲಿ ಪ್ರಗತಿ. ಮನಸ್ಸಿನಲ್ಲಿ ಸಕಾರಾತ್ಮಕ ಚಿಂತನೆ ಇರಲಿ."
+      ],
+      "daily_en": [
+        "Auspicious day for spiritual activities. Guidance from elders proves valuable.",
+        "Favorable for travel or auspicious beginnings. Fortune supports your efforts.",
+        "Progress in education and business. Keep an optimistic outlook."
+      ]
+    },
+    {
+      "id": "makara", "name_kn": "ಮಕರ", "name_en": "Capricorn", "symbol": "♑",
+      "lucky_color_kn": "ನೀಲಿ", "lucky_color_en": "Blue", "lucky_num": "8",
+      "daily_kn": [
+        "ಕಠಿಣ ಪರಿಶ್ರಮಕ್ಕೆ ಉತ್ತಮ ಮನ್ನಣೆ ಸಿಗಲಿದೆ. ಆಸ್ತಿ ಅಥವಾ ಕೃಷಿ ವಿಚಾರದಲ್ಲಿ ಶುಭ ಬೆಳವಣಿಗೆ.",
+        "ತಾಳ್ಮೆಯಿಂದ ವ್ಯವಹರಿಸಿದರೆ ದೊಡ್ಡ ಲಾಭ. ಕುಟುಂಬದ ಬೆಂಬಲ ಸದಾ ಇರುತ್ತದೆ.",
+        "ದೀರ್ಘಕಾಲದ ಆಸೆ ಈಡೇರುವ ಸೂಚನೆ. ಆರೋಗ್ಯದ ಕಡೆ ಗಮನವಿರಲಿ."
+      ],
+      "daily_en": [
+        "Consistent hard work earns recognition. Positive movement in property or agriculture matters.",
+        "Patience brings strong rewards. Family support remains rock-solid.",
+        "Signs of a long-held wish moving closer. Stay mindful of rest and health."
+      ]
+    },
+    {
+      "id": "kumbha", "name_kn": "ಕುಂಭ", "name_en": "Aquarius", "symbol": "♒",
+      "lucky_color_kn": "ಆಕಾಶ ನೀಲಿ", "lucky_color_en": "Sky Blue", "lucky_num": "8",
+      "daily_kn": [
+        "ಹೊಸ ಆಲೋಚನೆಗಳಿಂದ ಕೆಲಸದಲ್ಲಿ ಯಶಸ್ಸು. ಸ್ನೇಹಿತರಿಂದ ಸೂಕ್ತ ಸಮಯದಲ್ಲಿ ಸಹಾಯ ಸಿಗಲಿದೆ.",
+        "ಆರ್ಥಿಕ ಪ್ರಗತಿ ಕಂಡುಬರಲಿದೆ. ಸಾಮಾಜಿಕ ಕಾರ್ಯಗಳಲ್ಲಿ ಪಾಲ್ಗೊಳ್ಳುವ ಅವಕಾಶ.",
+        "ಮನಸ್ಸಿಗೆ ಹಿತವಾದ ಸುದ್ದಿ. ಹೊಸ ಯೋಜನೆಗಳನ್ನು ಪ್ರಾರಂಭಿಸಲು ಉತ್ತಮ ದಿನ."
+      ],
+      "daily_en": [
+        "Fresh ideas bring workplace success. Timely help arrives from friends.",
+        "Financial progress is visible. Opportunity to take part in community activities.",
+        "Pleasant news ahead. A good day to initiate new plans."
+      ]
+    },
+    {
+      "id": "meena", "name_kn": "ಮೀನ", "name_en": "Pisces", "symbol": "♓",
+      "lucky_color_kn": "ಬಂಗಾರದ ಹಳದಿ", "lucky_color_en": "Gold", "lucky_num": "3",
+      "daily_kn": [
+        "ದೇವಿಯ ಕೃಪೆಯಿಂದ ಮನಸ್ಸಿನ ಚಿಂತೆಗಳು ದೂರವಾಗಲಿವೆ. ಕುಟುಂಬದಲ್ಲಿ ಶಾಂತಿ ಮತ್ತು ಸಮೃದ್ಧಿ.",
+        "ದಾನಧರ್ಮ ಮತ್ತು ಸೇವಾ ಕಾರ್ಯಗಳಿಂದ ಪುಣ್ಯಪ್ರಾಪ್ತಿ. ವ್ಯಾಪಾರದಲ್ಲಿ ಸ್ಥಿರ ಲಾಭ.",
+        "ಕೌಟುಂಬಿಕ ಸಂತೋಷ ಹೆಚ್ಚಾಗಲಿದೆ. ಹಿರಿಯರ ಆರೋಗ್ಯ ಮತ್ತು ಆಶೀರ್ವಾದ ನಿಮ್ಮ ಜೊತೆಗಿದೆ."
+      ],
+      "daily_en": [
+        "Worries ease with divine grace. Peace and prosperity prevail at home.",
+        "Charity and service bring inner fulfillment. Steady returns in business.",
+        "Family happiness grows with elders' blessings beside you."
+      ]
+    }
+  ]
+}
